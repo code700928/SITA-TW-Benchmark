@@ -38,10 +38,13 @@ In MATLAB, with the repository root as the current folder, run:
 
 ```matlab
 addpath('code/mrbch');
-run_mrbch_60;
+run_mrbch_60('Repeats', 25);
 ```
 
-MRBCH is deterministic and is therefore run once per instance.
+The runner records 25 executions per instance, matching the paper's evaluation
+protocol. The default run produces 1,500 CSV rows, with a `Repeat` column. The
+packaged MRBCH implementation is deterministic, so repeated executions return
+the same objective.
 
 ## Imitation learning
 
@@ -54,9 +57,13 @@ python code/imitation_learning/train_imitation.py \
   --case-root data/training200/cases \
   --outdir checkpoints/hgnn_sl \
   --epochs 20 --validation-cases 20 \
+  --states-per-case 3 \
   --feature-variant normalized_resource_no_interval \
   --decoder greedy --device cuda --no-rerun-mrbch
 ```
+
+Training samples three independently drawn random unordered prefixes per case
+per epoch. It uses Adam with learning rate `2e-4` and weight decay `1e-5`.
 
 The NPZ cases already contain the teacher vector `y`, the teacher objective, the relaxation upper bound, and the optimality-certificate flag. No external comparison-algorithm result file is needed for training.
 

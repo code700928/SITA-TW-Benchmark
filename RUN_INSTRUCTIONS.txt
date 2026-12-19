@@ -101,11 +101,14 @@ Important notes:
 6. RUN MRBCH ON THE 60 BENCHMARK INSTANCES
 ------------------------------------------
 
-MRBCH is deterministic and should be run once per instance.
+Run MRBCH 25 times per instance to match the paper's evaluation protocol. The
+packaged implementation is deterministic, so repeated executions return the
+same objective; each execution is retained as a separate CSV row. The default
+run produces 1,500 rows (60 instances x 25 executions).
 
 From the repository root, use either the MATLAB desktop or:
 
-  matlab -batch "addpath('code/mrbch'); run_mrbch_60"
+  matlab -batch "addpath('code/mrbch'); run_mrbch_60('Repeats', 25)"
 
 The default result file is:
 
@@ -113,7 +116,7 @@ The default result file is:
 
 To run only the first few instances for a smoke test:
 
-  matlab -batch "addpath('code/mrbch'); run_mrbch_60('MaxCases', 2)"
+  matlab -batch "addpath('code/mrbch'); run_mrbch_60('MaxCases', 2, 'Repeats', 2)"
 
 
 7. TRAIN HGNN-SL BY IMITATION LEARNING
@@ -142,6 +145,9 @@ Run:
 Notes:
 
   - Use --device cpu --no-amp if CUDA is unavailable. CPU training is slower.
+  - Each training case supplies three independently drawn random unordered
+    teacher prefixes per epoch. No fixed empty prefix is inserted.
+  - The optimizer is Adam with learning rate 2e-4 and weight decay 1e-5.
   - The public code contains the reported normalized feature configuration.
     The later exploratory conflict-degree feature is not included.
   - training_state.pt is updated after each epoch. Re-running the same command

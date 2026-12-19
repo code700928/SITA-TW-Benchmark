@@ -185,9 +185,8 @@ def sample_prefix(
     teacher: np.ndarray,
     rng: np.random.Generator,
     max_fraction: float,
-    force_empty: bool,
 ) -> np.ndarray:
-    if force_empty or teacher.size <= 1:
+    if teacher.size <= 1:
         return np.zeros(0, dtype=np.int64)
     maximum = min(
         int(teacher.size) - 1,
@@ -261,7 +260,6 @@ def train_epoch(
                 teacher,
                 rng,
                 max_prefix,
-                force_empty=(state_number == 0),
             )
             state = TensorizedTemporalState.from_selected(
                 topology, prefix, validate=False
@@ -774,7 +772,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--early-stopping-patience", type=int, default=0)
     parser.add_argument("--early-stopping-min-delta", type=float, default=0.0)
     parser.add_argument("--validation-cases", type=int, default=16)
-    parser.add_argument("--states-per-case", type=int, default=2)
+    parser.add_argument("--states-per-case", type=int, default=3)
     parser.add_argument(
         "--decoder", choices=("greedy", "beam"), default="greedy"
     )
@@ -1031,6 +1029,8 @@ def main() -> None:
                 )
             ),
             "loss": "multi_positive_log_mass",
+            "optimizer": "Adam",
+            "prefix_sampling": "uniform_random_unordered_teacher_prefix_per_state_v1",
             "message_passing_contract": (
                 "independent_candidate_mlp_v1"
                 if not args.message_passing
@@ -1085,7 +1085,7 @@ def main() -> None:
         f"MODEL_PARAMETERS trainable={config['trainable_parameter_count']} "
         f"total={config['total_parameter_count']}"
     )
-    optimizer = torch.optim.AdamW(
+    optimizer = torch.optim.Adam(
         model.parameters(), lr=args.lr, weight_decay=args.weight_decay
     )
     scaler = torch.amp.GradScaler(
@@ -1100,6 +1100,17 @@ def main() -> None:
     state_path = args.outdir / "training_state.pt"
     if args.resume_training and state_path.is_file():
         checkpoint = torch.load(state_path, map_location=device, weights_only=False)
+        resume_contract = {
+            "optimizer": "Adam",
+            "prefix_sampling": "uniform_random_unordered_teacher_prefix_per_state_v1",
+            "states_per_case": int(args.states_per_case),
+        }
+        for key, value in resume_contract.items():
+            if checkpoint.get(key) != value:
+                raise RuntimeError(
+                    f"resume checkpoint mismatch for {key}; restart with "
+                    "--no-resume-training to use the current training procedure"
+                )
         expected = {
             "time_nodes": bool(args.time_nodes),
             "resource_nodes": bool(args.resource_nodes),
@@ -1199,6 +1210,9 @@ def main() -> None:
             "feature_variant": str(args.feature_variant),
             "hidden": int(args.hidden),
             "layers": int(args.layers),
+            "optimizer": "Adam",
+            "prefix_sampling": "uniform_random_unordered_teacher_prefix_per_state_v1",
+            "states_per_case": int(args.states_per_case),
             "python_random_state": random.getstate(),
             "numpy_random_state": np.random.get_state(),
             "torch_rng_state": torch.get_rng_state(),

@@ -1,0 +1,198 @@
+SITA-TW PUBLIC RELEASE: ENVIRONMENT AND RUN INSTRUCTIONS
+========================================================
+
+1. PACKAGE SCOPE
+----------------
+
+This package contains:
+
+  - 60 benchmark instances in MATLAB v7.3 format;
+  - 200 imitation-learning instances in compressed NPZ format;
+  - branch-and-price (B&P) code;
+  - deterministic MRBCH code;
+  - HGNN supervised imitation-learning code;
+  - one known feasible solution value and one relaxation upper bound for
+    each of the 260 instances.
+
+KCEA, DRL, the direct Gurobi baseline, and their result files are not included.
+
+
+2. REFERENCE HARDWARE AND OPERATING SYSTEM
+------------------------------------------
+
+The paper experiments used:
+
+  - Windows workstation;
+  - AMD Ryzen 9 9950X3D CPU;
+  - 32 GB system RAM;
+  - NVIDIA GeForce RTX 4090 GPU.
+
+The code is not tied to this exact workstation. A CUDA-capable GPU is strongly
+recommended for HGNN training and GPU pricing. MRBCH runs in MATLAB on the CPU.
+
+
+3. SOFTWARE ENVIRONMENT
+-----------------------
+
+Recommended:
+
+  - Python 3.10 or 3.11 (the release was checked with Python 3.11.9);
+  - a PyTorch build compatible with the installed NVIDIA driver;
+  - CUDA 12.x for GPU execution;
+  - Gurobi 10.0.1 with a valid license for the B&P restricted master;
+  - MATLAB R2022b or later for MRBCH.
+
+The release check used NumPy 2.4.6, SciPy 1.17.1, h5py 3.16.0, and
+PyTorch 2.12.0+cu126. Exact versions of these four packages are not required,
+but Gurobi 10.0.1 is the paper version and is pinned in the B&P requirements.
+
+Create and activate a Python environment from the repository root:
+
+  python -m venv .venv
+  .\.venv\Scripts\Activate.ps1
+  python -m pip install --upgrade pip
+  pip install -r code\branch_and_price\requirements.txt
+  pip install -r code\imitation_learning\requirements.txt
+
+
+4. VALIDATE THE PACKAGE FIRST
+-----------------------------
+
+Run:
+
+  python validate_release.py
+
+Expected final line:
+
+  VALIDATION_OK benchmark=60 training=200 combined=260 benchmark_certified=30 training_certified=39
+
+The validator checks file counts, relative paths, SHA-256 values, solution
+records, training labels, and Python syntax.
+
+
+5. RUN B&P ON THE 60 BENCHMARK INSTANCES
+----------------------------------------
+
+From the repository root, run:
+
+  python code\branch_and_price\run_branch_price_60.py `
+    --manifest data\benchmark60\manifest.csv `
+    --output-dir results\branch_and_price `
+    --repeats 1 `
+    --time-limit 600 `
+    --node-workers 2 `
+    --torch-threads 6 `
+    --variant full
+
+Important notes:
+
+  - The 600-second limit is applied to every benchmark instance.
+  - Use --variant full for the paper algorithm.
+  - The runner writes a JSON checkpoint after every completed case.
+  - If the process is interrupted, run the same command again. Completed
+    case/repeat pairs are skipped automatically.
+  - Final records are written to:
+      results\branch_and_price\branch_price_once.csv
+      results\branch_and_price\branch_price_once.jsonl
+  - B&P requires a working Gurobi license. Check the license before starting
+    a long run.
+
+
+6. RUN MRBCH ON THE 60 BENCHMARK INSTANCES
+------------------------------------------
+
+MRBCH is deterministic and should be run once per instance.
+
+From the repository root, use either the MATLAB desktop or:
+
+  matlab -batch "addpath('code/mrbch'); run_mrbch_60"
+
+The default result file is:
+
+  results\mrbch_60.csv
+
+To run only the first few instances for a smoke test:
+
+  matlab -batch "addpath('code/mrbch'); run_mrbch_60('MaxCases', 2)"
+
+
+7. TRAIN HGNN-SL BY IMITATION LEARNING
+--------------------------------------
+
+The 200 cases are split into 180 training cases and 20 validation cases by
+the training program. The teacher label is the binary vector y stored in each
+NPZ case. The normalized feature configuration used by the reported HGNN-SL
+model is selected explicitly below.
+
+Run:
+
+  python code\imitation_learning\train_imitation.py `
+    --case-root data\training200\cases `
+    --outdir checkpoints\hgnn_sl `
+    --epochs 20 `
+    --validation-cases 20 `
+    --states-per-case 3 `
+    --feature-variant normalized_resource_no_interval `
+    --aggregation-mode mean `
+    --decoder greedy `
+    --device cuda `
+    --amp `
+    --no-rerun-mrbch
+
+Notes:
+
+  - Use --device cpu --no-amp if CUDA is unavailable. CPU training is slower.
+  - The public code contains the reported normalized feature configuration.
+    The later exploratory conflict-degree feature is not included.
+  - training_state.pt is updated after each epoch. Re-running the same command
+    resumes training automatically.
+  - epoch_XX.pt stores every epoch checkpoint.
+  - best_model.pt stores the checkpoint selected on the 20 validation cases.
+  - training_history.json and summary.json store the training and validation
+    statistics.
+  - This package supplies the training pool only. With the direct
+    data\training200\cases layout, the program finishes after training and
+    validation and does not claim an independent test result.
+
+
+8. INSTANCE, SOLUTION, AND BOUND FILES
+--------------------------------------
+
+Benchmark manifest:
+
+  data\benchmark60\manifest.csv
+
+Training manifest:
+
+  data\training200\manifest.csv
+
+Combined 260-instance solution and bound index:
+
+  solutions\known_solutions_and_bounds_260.csv
+
+Collection-specific records:
+
+  solutions\benchmark60_known_solutions_and_bounds.csv
+  solutions\training200_known_solutions_and_bounds.csv
+  solutions\training200_selected_quads.jsonl
+
+Interpretation:
+
+  - known_solution_objective is a recorded feasible incumbent;
+  - relaxation_upper_bound is the corresponding valid upper bound;
+  - proven_optimal=1 means the incumbent was certified optimal;
+  - proven_optimal=0 means the record remains an incumbent and must not be
+    described as a certified optimum.
+
+Selected training quads are zero-based in the JSONL file and correspond to the
+rows of the tuple array in the matching NPZ case.
+
+
+9. GITHUB UPLOAD
+----------------
+
+Upload the contents of this directory as the repository root. Do not upload
+the sibling ZIP archive into the Git repository. Every individual data file is
+below 24 MB, so normal Git is sufficient and Git LFS is not required.
+
+See UPLOAD_HANDOFF.md for the minimal Git commands.

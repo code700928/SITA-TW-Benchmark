@@ -1,0 +1,6 @@
+numpy
+scipy
+h5py
+torch
+gurobipy==10.0.1
+highspy

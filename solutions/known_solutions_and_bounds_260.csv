@@ -1,0 +1,261 @@
+collection,public_id,instance_path,known_solution_objective,relaxation_upper_bound,relative_gap_pct,proven_optimal,solution_representation
+benchmark60,HARD-01,data/benchmark60/raw_mat/case_001.mat,16.3729418607288,16.4292912634734,0.344161747009037,0,B&P incumbent objective
+benchmark60,HARD-02,data/benchmark60/raw_mat/case_002.mat,13.89375467643,13.89375467643,0,1,B&P incumbent objective
+benchmark60,HARD-03,data/benchmark60/raw_mat/case_003.mat,20.817751709102,21.0470847092672,1.1016223239177,0,B&P incumbent objective
+benchmark60,HARD-04,data/benchmark60/raw_mat/case_004.mat,17.4367134495377,18.31681794526,5.04742191393706,0,B&P incumbent objective
+benchmark60,HARD-05,data/benchmark60/raw_mat/case_005.mat,17.9983209385499,18.0938770677551,0.530916909035306,0,B&P incumbent objective
+benchmark60,HARD-06,data/benchmark60/raw_mat/case_006.mat,12.5460712572252,12.5502402978454,0.0332298496853201,0,B&P incumbent objective
+benchmark60,HARD-07,data/benchmark60/raw_mat/case_007.mat,20.7211701029934,20.8280632174749,0.515864277693824,0,B&P incumbent objective
+benchmark60,HARD-08,data/benchmark60/raw_mat/case_008.mat,20.7317847901562,20.7317847901562,0,1,B&P incumbent objective
+benchmark60,HARD-09,data/benchmark60/raw_mat/case_009.mat,25.6378155030913,25.643880671823,0.0236571198157432,0,B&P incumbent objective
+benchmark60,HARD-10,data/benchmark60/raw_mat/case_010.mat,33.7681709647882,33.7681709647882,0,1,B&P incumbent objective
+benchmark60,HARD-11,data/benchmark60/raw_mat/case_011.mat,24.6247464789001,24.7850039282353,0.650798372574318,0,B&P incumbent objective
+benchmark60,HARD-12,data/benchmark60/raw_mat/case_012.mat,44.2392641838327,45.1103255665179,1.96897800801023,0,B&P incumbent objective
+benchmark60,HARD-13,data/benchmark60/raw_mat/case_013.mat,23.9942509670739,24.05369132134,0.247727484169796,0,B&P incumbent objective
+benchmark60,HARD-14,data/benchmark60/raw_mat/case_014.mat,31.9079579879756,31.919483373046,0.0361207228450213,0,B&P incumbent objective
+benchmark60,HARD-15,data/benchmark60/raw_mat/case_015.mat,35.230620067041,37.1287335634188,5.38768120676238,0,B&P incumbent objective
+benchmark60,HARD-16,data/benchmark60/raw_mat/case_016.mat,33.5938228944788,35.126967929129,4.56377066541629,0,B&P incumbent objective
+benchmark60,HARD-17,data/benchmark60/raw_mat/case_017.mat,46.0013023347705,46.5454273190015,1.18284691218337,0,B&P incumbent objective
+benchmark60,HARD-18,data/benchmark60/raw_mat/case_018.mat,45.9935840382911,47.2712614259501,2.77794699929289,0,B&P incumbent objective
+benchmark60,HARD-19,data/benchmark60/raw_mat/case_019.mat,30.2221015491552,32.2038587785377,6.55731113258028,0,B&P incumbent objective
+benchmark60,HARD-20,data/benchmark60/raw_mat/case_020.mat,45.3637024755289,45.3664865307029,0.00613718683011968,0,B&P incumbent objective
+benchmark60,HARD-21,data/benchmark60/raw_mat/case_021.mat,36.1197311405163,37.474037736095,3.74949245970316,0,B&P incumbent objective
+benchmark60,HARD-22,data/benchmark60/raw_mat/case_022.mat,24.3700430836932,24.3700430836932,0,1,B&P incumbent objective
+benchmark60,HARD-23,data/benchmark60/raw_mat/case_023.mat,42.6408625059785,44.178617199338,3.60629359489134,0,B&P incumbent objective
+benchmark60,HARD-24,data/benchmark60/raw_mat/case_024.mat,48.9039231193433,48.9042412593941,0.000650540959647173,0,B&P incumbent objective
+benchmark60,MOP5-01-M1,data/benchmark60/raw_mat/case_025.mat,28.7315674779817,28.7315674779817,0,1,B&P incumbent objective
+benchmark60,MOP5-02-M1,data/benchmark60/raw_mat/case_026.mat,33.3367709744645,33.3367709744645,0,1,B&P incumbent objective
+benchmark60,MOP5-03-M1,data/benchmark60/raw_mat/case_027.mat,51.3833307485198,51.3833307485198,0,1,B&P incumbent objective
+benchmark60,MOP5-04-M1,data/benchmark60/raw_mat/case_028.mat,62.129363818008,62.129363818008,0,1,B&P incumbent objective
+benchmark60,MOP5-05-M1,data/benchmark60/raw_mat/case_029.mat,108.38108198011,108.38108198011,0,1,B&P incumbent objective
+benchmark60,MOP5-06-M1,data/benchmark60/raw_mat/case_030.mat,96.523374181124,96.523374181124,0,1,B&P incumbent objective
+benchmark60,MOP5-07-M1,data/benchmark60/raw_mat/case_031.mat,24.1279980356352,24.1279980356352,0,1,B&P incumbent objective
+benchmark60,MOP5-08-M1,data/benchmark60/raw_mat/case_032.mat,38.5988580915935,38.5988580915935,0,1,B&P incumbent objective
+benchmark60,MOP5-09-M1,data/benchmark60/raw_mat/case_033.mat,54.017458144264,54.017458144264,0,1,B&P incumbent objective
+benchmark60,MOP5-10-M1,data/benchmark60/raw_mat/case_034.mat,78.1212917030488,78.1212917030488,0,1,B&P incumbent objective
+benchmark60,MOP5-11-M1,data/benchmark60/raw_mat/case_035.mat,131.42650239315,131.42650239315,0,1,B&P incumbent objective
+benchmark60,MOP5-12-M1,data/benchmark60/raw_mat/case_036.mat,182.686098648687,182.686098648687,0,1,B&P incumbent objective
+benchmark60,MOP5-01-M2,data/benchmark60/raw_mat/case_037.mat,28.7315674779817,28.7315674779817,0,1,B&P incumbent objective
+benchmark60,MOP5-02-M2,data/benchmark60/raw_mat/case_038.mat,38.0313218131635,38.0313218131635,0,1,B&P incumbent objective
+benchmark60,MOP5-03-M2,data/benchmark60/raw_mat/case_039.mat,51.3833307485198,51.3833307485198,0,1,B&P incumbent objective
+benchmark60,MOP5-04-M2,data/benchmark60/raw_mat/case_040.mat,70.5371152809142,70.5371152809142,0,1,B&P incumbent objective
+benchmark60,MOP5-05-M2,data/benchmark60/raw_mat/case_041.mat,108.38108198011,108.38108198011,0,1,B&P incumbent objective
+benchmark60,MOP5-06-M2,data/benchmark60/raw_mat/case_042.mat,110.315333296518,110.315333296518,0,1,B&P incumbent objective
+benchmark60,MOP5-07-M2,data/benchmark60/raw_mat/case_043.mat,24.1279980356352,24.1279980356352,0,1,B&P incumbent objective
+benchmark60,MOP5-08-M2,data/benchmark60/raw_mat/case_044.mat,41.6232656326437,41.6232656326437,0,1,B&P incumbent objective
+benchmark60,MOP5-09-M2,data/benchmark60/raw_mat/case_045.mat,54.017458144264,54.017458144264,0,1,B&P incumbent objective
+benchmark60,MOP5-10-M2,data/benchmark60/raw_mat/case_046.mat,83.13749032253,83.13749032253,0,1,B&P incumbent objective
+benchmark60,MOP5-11-M2,data/benchmark60/raw_mat/case_047.mat,131.42650239315,131.42650239315,0,1,B&P incumbent objective
+benchmark60,MOP5-12-M2,data/benchmark60/raw_mat/case_048.mat,190.681195259356,190.681195259356,0,1,B&P incumbent objective
+benchmark60,HARD-L15-01,data/benchmark60/raw_mat/case_049.mat,23.8320371635129,23.8837465432663,0.216974232620996,0,B&P incumbent objective
+benchmark60,HARD-L15-02,data/benchmark60/raw_mat/case_050.mat,46.2799215503582,46.2810216821043,0.00237712534781137,0,B&P incumbent objective
+benchmark60,HARD-L15-03,data/benchmark60/raw_mat/case_051.mat,32.2743260924887,32.3669680108741,0.287045244941239,0,B&P incumbent objective
+benchmark60,HARD-L15-04,data/benchmark60/raw_mat/case_052.mat,42.4064083385523,42.4064083385523,0,1,B&P incumbent objective
+benchmark60,HARD-L15-05,data/benchmark60/raw_mat/case_053.mat,44.5301482115586,44.5534085291702,0.0522349880828914,0,B&P incumbent objective
+benchmark60,HARD-L15-06,data/benchmark60/raw_mat/case_054.mat,47.1031509492759,47.1565340464468,0.113332327233014,0,B&P incumbent objective
+benchmark60,HARD-L15-07,data/benchmark60/raw_mat/case_055.mat,31.0293266935875,31.0631099463609,0.108875236343463,0,B&P incumbent objective
+benchmark60,HARD-L15-08,data/benchmark60/raw_mat/case_056.mat,42.430759070834,42.4739110964995,0.101699867290858,0,B&P incumbent objective
+benchmark60,HARD-L15-09,data/benchmark60/raw_mat/case_057.mat,51.7988390429909,51.8953464611158,0.186311932676391,0,B&P incumbent objective
+benchmark60,HARD-L15-10,data/benchmark60/raw_mat/case_058.mat,31.7945404231795,31.7945404231795,0,1,B&P incumbent objective
+benchmark60,HARD-L15-11,data/benchmark60/raw_mat/case_059.mat,60.5587995998223,60.5863045874863,0.0454186474068304,0,B&P incumbent objective
+benchmark60,HARD-L15-12,data/benchmark60/raw_mat/case_060.mat,42.914465267716,42.9186630114005,0.00978165207999644,0,B&P incumbent objective
+training200,train_0001,data/training200/cases/case_0001.npz,19.9961689207969,20.033911444511,0.188748774145792,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0002,data/training200/cases/case_0002.npz,11.923177464894,11.923177464894,0,1,binary y vector in NPZ and selected-quads JSONL
+training200,train_0003,data/training200/cases/case_0003.npz,13.9676981523563,14.1315771534543,1.17327135302082,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0004,data/training200/cases/case_0004.npz,11.7273070949154,11.747971338449,0.176206211420475,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0005,data/training200/cases/case_0005.npz,15.0181343536405,15.0370008638001,0.125624859355881,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0006,data/training200/cases/case_0006.npz,11.9947410117435,11.9947410117435,0,1,binary y vector in NPZ and selected-quads JSONL
+training200,train_0007,data/training200/cases/case_0007.npz,24.646009852261,24.6617586151552,0.0638998482455727,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0008,data/training200/cases/case_0008.npz,19.7664070157885,19.7751387940785,0.0441748380624255,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0009,data/training200/cases/case_0009.npz,21.4206205765319,21.4241936284869,0.0166804315599938,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0010,data/training200/cases/case_0010.npz,10.7907120523262,11.1578487780147,3.40234012276653,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0011,data/training200/cases/case_0011.npz,18.5519793105758,18.5559728551742,0.0215262454293175,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0012,data/training200/cases/case_0012.npz,14.8395975421709,14.8423869318898,0.0187969364459983,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0013,data/training200/cases/case_0013.npz,21.8426398149894,21.9038775760663,0.280358791774418,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0014,data/training200/cases/case_0014.npz,14.5671378316897,14.5671378316897,0,1,binary y vector in NPZ and selected-quads JSONL
+training200,train_0015,data/training200/cases/case_0015.npz,17.281591863264,17.8524639018848,3.30335332032902,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0016,data/training200/cases/case_0016.npz,17.6661176505342,17.7071370910578,0.232192728108507,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0017,data/training200/cases/case_0017.npz,25.8980456283062,25.9250041092064,0.104094653654969,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0018,data/training200/cases/case_0018.npz,20.513276652073,20.513276652073,0,1,binary y vector in NPZ and selected-quads JSONL
+training200,train_0019,data/training200/cases/case_0019.npz,23.1778139839538,23.2674432705974,0.386702933700356,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0020,data/training200/cases/case_0020.npz,26.6440195815496,27.0999813626042,1.71131003585642,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0021,data/training200/cases/case_0021.npz,8.74317274377881,8.95325958257101,2.40286729942155,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0022,data/training200/cases/case_0022.npz,21.3140730673436,21.3306708889853,0.0778725942681656,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0023,data/training200/cases/case_0023.npz,17.5434985360709,17.6158694080796,0.412522461582931,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0024,data/training200/cases/case_0024.npz,17.3483195871699,17.3819487584918,0.193846851580664,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0025,data/training200/cases/case_0025.npz,19.8833920192065,19.9793047323596,0.482376010392979,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0026,data/training200/cases/case_0026.npz,21.0735257562995,21.1773548348494,0.492699132316927,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0027,data/training200/cases/case_0027.npz,18.2476032151573,18.5520463795705,1.66840083502198,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0028,data/training200/cases/case_0028.npz,25.5354938954737,25.6132606161872,0.304543632607468,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0029,data/training200/cases/case_0029.npz,14.1569897354976,14.1682209013552,0.0793330084110157,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0030,data/training200/cases/case_0030.npz,23.3517596654667,23.3517596654667,0,1,binary y vector in NPZ and selected-quads JSONL
+training200,train_0031,data/training200/cases/case_0031.npz,21.5645626691783,21.5795935187951,0.0697016204196157,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0032,data/training200/cases/case_0032.npz,26.4468039303281,26.4468039303281,0,1,binary y vector in NPZ and selected-quads JSONL
+training200,train_0033,data/training200/cases/case_0033.npz,19.4976437483543,19.5010480323383,0.0174599763332864,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0034,data/training200/cases/case_0034.npz,26.5404400086195,26.5404400086195,0,1,binary y vector in NPZ and selected-quads JSONL
+training200,train_0035,data/training200/cases/case_0035.npz,13.9141148678787,13.9418859967487,0.199589619128831,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0036,data/training200/cases/case_0036.npz,17.2734648244024,17.4498297042933,1.02101623318642,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0037,data/training200/cases/case_0037.npz,17.3996994086005,17.8332378588131,2.49164333263318,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0038,data/training200/cases/case_0038.npz,12.2787813286141,12.2809897830259,0.0179859413785771,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0039,data/training200/cases/case_0039.npz,15.9057240030908,15.9192516430633,0.0850488790693571,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0040,data/training200/cases/case_0040.npz,24.870953425129,24.870953425129,0,1,binary y vector in NPZ and selected-quads JSONL
+training200,train_0041,data/training200/cases/case_0041.npz,23.9744322789827,23.9744322789827,0,1,binary y vector in NPZ and selected-quads JSONL
+training200,train_0042,data/training200/cases/case_0042.npz,12.5705514203935,12.7579161383346,1.49050516302038,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0043,data/training200/cases/case_0043.npz,14.9186233047616,14.9686259422983,0.335169247961199,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0044,data/training200/cases/case_0044.npz,19.6907277419644,19.6907277419644,0,1,binary y vector in NPZ and selected-quads JSONL
+training200,train_0045,data/training200/cases/case_0045.npz,16.4605287177583,16.5196151223901,0.358958121242226,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0046,data/training200/cases/case_0046.npz,15.3250075271561,15.3765235362403,0.336156501018621,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0047,data/training200/cases/case_0047.npz,20.6150603754727,21.0272162709318,1.99929511702724,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0048,data/training200/cases/case_0048.npz,17.6336602518917,17.7211954948322,0.496409943766917,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0049,data/training200/cases/case_0049.npz,21.5604674640709,21.6434611484982,0.384934531524804,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0050,data/training200/cases/case_0050.npz,21.3643416916367,21.6229480630609,1.21045794509731,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0051,data/training200/cases/case_0051.npz,26.8103744820464,26.8158595328833,0.0204586878882622,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0052,data/training200/cases/case_0052.npz,31.7627849748956,31.7627849748956,0,1,binary y vector in NPZ and selected-quads JSONL
+training200,train_0053,data/training200/cases/case_0053.npz,24.9527431616579,24.9749202961523,0.0888765389467613,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0054,data/training200/cases/case_0054.npz,20.8659995869844,20.9620556469719,0.460347272542974,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0055,data/training200/cases/case_0055.npz,13.4895214792169,13.5350960356867,0.337851543066253,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0056,data/training200/cases/case_0056.npz,26.8553700368792,26.9599037439153,0.38924694350716,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0057,data/training200/cases/case_0057.npz,17.3134877119495,17.3198212386706,0.0365814608033511,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0058,data/training200/cases/case_0058.npz,15.1164720908674,15.1705774747434,0.357923353747839,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0059,data/training200/cases/case_0059.npz,24.0224675873829,24.1266263420653,0.433588907149457,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0060,data/training200/cases/case_0060.npz,12.9013993318127,12.9013993318127,0,1,binary y vector in NPZ and selected-quads JSONL
+training200,train_0061,data/training200/cases/case_0061.npz,17.7697818653081,18.0664660264342,1.66959934215822,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0062,data/training200/cases/case_0062.npz,26.252160273756,26.2724492932434,0.0772851425398456,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0063,data/training200/cases/case_0063.npz,27.292912512484,27.4202705991131,0.466634283060943,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0064,data/training200/cases/case_0064.npz,22.7573888487815,22.8664811041915,0.479370705202362,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0065,data/training200/cases/case_0065.npz,14.9269856549314,14.9280434679991,0.00708658192704406,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0066,data/training200/cases/case_0066.npz,31.882358946284,31.9442494232582,0.194121385680585,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0067,data/training200/cases/case_0067.npz,22.718030955486,22.7380671395714,0.0881950734406751,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0068,data/training200/cases/case_0068.npz,20.8516716429213,20.9591272003814,0.51533305962378,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0069,data/training200/cases/case_0069.npz,20.7859530861109,20.8072178237308,0.102303404283824,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0070,data/training200/cases/case_0070.npz,17.8039251174811,17.8039251174811,0,1,binary y vector in NPZ and selected-quads JSONL
+training200,train_0071,data/training200/cases/case_0071.npz,22.6213837053368,22.6277293494637,0.0280515295154515,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0072,data/training200/cases/case_0072.npz,22.5257220679318,22.5257220679318,0,1,binary y vector in NPZ and selected-quads JSONL
+training200,train_0073,data/training200/cases/case_0073.npz,29.5915336464379,29.5915845583135,0.000172048789837957,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0074,data/training200/cases/case_0074.npz,26.6483935870052,26.6483935870052,0,1,binary y vector in NPZ and selected-quads JSONL
+training200,train_0075,data/training200/cases/case_0075.npz,22.4429283422222,22.4429283422222,0,1,binary y vector in NPZ and selected-quads JSONL
+training200,train_0076,data/training200/cases/case_0076.npz,27.8335410042783,27.8405589213919,0.0252138853355666,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0077,data/training200/cases/case_0077.npz,19.7173829866052,19.9496714249254,1.17808959981153,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0078,data/training200/cases/case_0078.npz,14.9126517256574,15.0718436616416,1.0674958344955,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0079,data/training200/cases/case_0079.npz,17.7277712484421,17.7576505079567,0.168544929285748,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0080,data/training200/cases/case_0080.npz,40.1504865150981,40.1504865150981,0,1,binary y vector in NPZ and selected-quads JSONL
+training200,train_0081,data/training200/cases/case_0081.npz,27.4561351097597,27.4704273496212,0.0520548132662893,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0082,data/training200/cases/case_0082.npz,33.7825778845497,33.7825778845497,0,1,binary y vector in NPZ and selected-quads JSONL
+training200,train_0083,data/training200/cases/case_0083.npz,23.7754352937722,24.638996886606,3.63215891597172,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0084,data/training200/cases/case_0084.npz,38.9606804858929,38.9606804858929,0,1,binary y vector in NPZ and selected-quads JSONL
+training200,train_0085,data/training200/cases/case_0085.npz,18.8469369284276,18.9342559139588,0.463305978381491,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0086,data/training200/cases/case_0086.npz,21.2124042940922,21.2124042940922,0,1,binary y vector in NPZ and selected-quads JSONL
+training200,train_0087,data/training200/cases/case_0087.npz,15.5156867222399,15.6984266909221,1.17777557612237,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0088,data/training200/cases/case_0088.npz,27.7740401128176,27.7911199156847,0.0614955649151994,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0089,data/training200/cases/case_0089.npz,21.2781022505157,21.3052787376836,0.127720446344206,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0090,data/training200/cases/case_0090.npz,32.5301415390231,32.559070575677,0.0889299440006254,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0091,data/training200/cases/case_0091.npz,17.3401425300422,17.5365544221495,1.13270056325644,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0092,data/training200/cases/case_0092.npz,29.1409769651046,29.1409769651046,0,1,binary y vector in NPZ and selected-quads JSONL
+training200,train_0093,data/training200/cases/case_0093.npz,32.1390067859691,32.1810077597251,0.130685350781607,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0094,data/training200/cases/case_0094.npz,33.5829060565976,33.5829060565976,0,1,binary y vector in NPZ and selected-quads JSONL
+training200,train_0095,data/training200/cases/case_0095.npz,22.6834496240863,22.7211292008217,0.166110434523122,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0096,data/training200/cases/case_0096.npz,34.025068284351,34.0258393582562,0.00226619355683973,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0097,data/training200/cases/case_0097.npz,14.2040165983549,14.4797209484018,1.9410308917752,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0098,data/training200/cases/case_0098.npz,36.1586736387644,36.1592804218254,0.0016781120544042,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0099,data/training200/cases/case_0099.npz,23.7181336398503,23.7293695613056,0.047372704893033,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0100,data/training200/cases/case_0100.npz,14.0209033099935,14.0214720238461,0.00405618553968017,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0101,data/training200/cases/case_0101.npz,15.3872821939149,15.3872821939149,0,1,binary y vector in NPZ and selected-quads JSONL
+training200,train_0102,data/training200/cases/case_0102.npz,19.5422693126038,19.7066213362581,0.841007873882313,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0103,data/training200/cases/case_0103.npz,18.2401747236929,18.2680705695638,0.152936286485504,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0104,data/training200/cases/case_0104.npz,28.6237484820717,28.6318607219258,0.0283409416457929,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0105,data/training200/cases/case_0105.npz,16.6908232059844,16.8278490917426,0.820965413551776,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0106,data/training200/cases/case_0106.npz,9.71175217277571,9.74422023764464,0.334317271397634,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0107,data/training200/cases/case_0107.npz,19.7938053759069,19.7986413954156,0.0244319847391952,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0108,data/training200/cases/case_0108.npz,21.466914156701,21.5186234348308,0.240878953315652,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0109,data/training200/cases/case_0109.npz,17.9901606815141,18.2225463782908,1.29173774982172,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0110,data/training200/cases/case_0110.npz,26.9754555328053,26.9827010857335,0.0268597982315672,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0111,data/training200/cases/case_0111.npz,19.3619947600318,19.4489551072022,0.449129070884423,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0112,data/training200/cases/case_0112.npz,34.7699597390416,34.7730889513712,0.00899975827735297,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0113,data/training200/cases/case_0113.npz,22.8581332175942,22.8812063757328,0.100940693270762,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0114,data/training200/cases/case_0114.npz,18.3231576648101,18.347633207482,0.133577100189761,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0115,data/training200/cases/case_0115.npz,15.1939256380588,15.9008708937393,4.65281502964334,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0116,data/training200/cases/case_0116.npz,23.2576080297945,23.2841548668009,0.114142593565352,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0117,data/training200/cases/case_0117.npz,21.1621775909818,21.1750260582604,0.0607142966426185,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0118,data/training200/cases/case_0118.npz,31.4739771689855,31.4739771689855,0,1,binary y vector in NPZ and selected-quads JSONL
+training200,train_0119,data/training200/cases/case_0119.npz,16.8588427147739,16.8674700443423,0.0511739133838854,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0120,data/training200/cases/case_0120.npz,27.0572149078948,27.0572149078948,0,1,binary y vector in NPZ and selected-quads JSONL
+training200,train_0121,data/training200/cases/case_0121.npz,20.8945995491602,21.2062101431185,1.49134513549862,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0122,data/training200/cases/case_0122.npz,33.5676601029344,33.5681363810964,0.0014188601783078,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0123,data/training200/cases/case_0123.npz,16.6972759536679,16.7002291571606,0.0176867382495056,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0124,data/training200/cases/case_0124.npz,22.9106947270423,22.9106947270423,0,1,binary y vector in NPZ and selected-quads JSONL
+training200,train_0125,data/training200/cases/case_0125.npz,21.7219373315538,21.7219373315538,0,1,binary y vector in NPZ and selected-quads JSONL
+training200,train_0126,data/training200/cases/case_0126.npz,41.2593873496165,41.2593873496165,0,1,binary y vector in NPZ and selected-quads JSONL
+training200,train_0127,data/training200/cases/case_0127.npz,24.8515901811447,24.8688645434844,0.0695100885448179,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0128,data/training200/cases/case_0128.npz,31.1799825587036,31.1799825587036,0,1,binary y vector in NPZ and selected-quads JSONL
+training200,train_0129,data/training200/cases/case_0129.npz,11.8587103292787,11.8613944278076,0.0226339834124405,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0130,data/training200/cases/case_0130.npz,23.3554415037112,23.3621855421357,0.0288756623307081,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0131,data/training200/cases/case_0131.npz,21.5359892504604,21.6039109622191,0.315387006228481,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0132,data/training200/cases/case_0132.npz,24.0382121623093,24.0621935312941,0.0997635299284208,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0133,data/training200/cases/case_0133.npz,19.5617909937715,19.577926415192,0.0824843769445711,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0134,data/training200/cases/case_0134.npz,29.2789924329249,29.2859947312928,0.0239157764187665,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0135,data/training200/cases/case_0135.npz,19.9598095291519,20.0088597785409,0.245745077463564,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0136,data/training200/cases/case_0136.npz,27.1485250287307,27.1563967606764,0.0289950630370869,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0137,data/training200/cases/case_0137.npz,26.194347812502,26.2179976025458,0.0902858517917146,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0138,data/training200/cases/case_0138.npz,14.8680924201203,14.8680924201203,0,1,binary y vector in NPZ and selected-quads JSONL
+training200,train_0139,data/training200/cases/case_0139.npz,19.4591845509147,19.7925575859118,1.71319118807299,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0140,data/training200/cases/case_0140.npz,30.2064124233303,30.2072469274451,0.00276267205479062,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0141,data/training200/cases/case_0141.npz,17.819304380776,17.8284329806209,0.0512287104467333,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0142,data/training200/cases/case_0142.npz,19.0351338063642,19.0661678891331,0.163035800454723,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0143,data/training200/cases/case_0143.npz,23.994918156571,24.1380276340565,0.596415776672672,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0144,data/training200/cases/case_0144.npz,21.6141228628611,21.620052105758,0.0274322623894194,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0145,data/training200/cases/case_0145.npz,20.2762856618928,20.2772317034651,0.00466575381740834,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0146,data/training200/cases/case_0146.npz,43.2796094082003,43.2963318153014,0.0386380730552404,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0147,data/training200/cases/case_0147.npz,19.5095122038496,19.5251544884236,0.0801777328439875,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0148,data/training200/cases/case_0148.npz,22.2587861156942,22.2609828342665,0.00986899537516102,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0149,data/training200/cases/case_0149.npz,26.4481665216235,27.068424976427,2.3451850785061,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0150,data/training200/cases/case_0150.npz,30.8590695577292,30.8590695577292,0,1,binary y vector in NPZ and selected-quads JSONL
+training200,train_0151,data/training200/cases/case_0151.npz,23.3498676477063,23.4939933506947,0.617244196681963,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0152,data/training200/cases/case_0152.npz,18.0727352694959,18.1217437869108,0.271173769128619,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0153,data/training200/cases/case_0153.npz,30.0589905976286,30.1949566876501,0.452330857817386,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0154,data/training200/cases/case_0154.npz,35.1966712991298,35.1966712991298,0,1,binary y vector in NPZ and selected-quads JSONL
+training200,train_0155,data/training200/cases/case_0155.npz,21.12047918089,21.3577263206963,1.12330377438145,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0156,data/training200/cases/case_0156.npz,41.117345642483,41.1426847322772,0.0616262781516931,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0157,data/training200/cases/case_0157.npz,16.5712708191627,16.6611890629547,0.542615257292703,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0158,data/training200/cases/case_0158.npz,11.929413105799,11.988228103343,0.493025071915659,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0159,data/training200/cases/case_0159.npz,12.3390274461478,12.3537005239098,0.118915999060873,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0160,data/training200/cases/case_0160.npz,23.2307232430497,23.2307232430497,0,1,binary y vector in NPZ and selected-quads JSONL
+training200,train_0161,data/training200/cases/case_0161.npz,15.6657510962208,15.6657510962208,0,1,binary y vector in NPZ and selected-quads JSONL
+training200,train_0162,data/training200/cases/case_0162.npz,29.501498703343,29.5339805784529,0.110102457629537,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0163,data/training200/cases/case_0163.npz,20.943180935452,20.9491249609671,0.0283816748442432,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0164,data/training200/cases/case_0164.npz,16.1400152650547,16.1417646721843,0.0108389434635471,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0165,data/training200/cases/case_0165.npz,24.8384780922539,24.8450261523561,0.026362565685033,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0166,data/training200/cases/case_0166.npz,27.2463180542217,27.2615989778633,0.0560843619721067,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0167,data/training200/cases/case_0167.npz,17.0624099107407,17.1149963748561,0.308200684372515,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0168,data/training200/cases/case_0168.npz,15.1225309132607,15.2061957975704,0.553246574859182,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0169,data/training200/cases/case_0169.npz,18.4120919604051,18.7490762880333,1.83023378523658,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0170,data/training200/cases/case_0170.npz,26.5462840601279,26.5528605296069,0.0247735971788434,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0171,data/training200/cases/case_0171.npz,16.2181372314633,16.2972134103296,0.487578676501108,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0172,data/training200/cases/case_0172.npz,30.4058437717957,30.4275261645768,0.0713099525992987,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0173,data/training200/cases/case_0173.npz,17.9326087904374,17.9507095917832,0.100937914596385,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0174,data/training200/cases/case_0174.npz,29.9090401253001,29.9090401253001,0,1,binary y vector in NPZ and selected-quads JSONL
+training200,train_0175,data/training200/cases/case_0175.npz,14.7703649011995,14.7754921854163,0.0347133212418804,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0176,data/training200/cases/case_0176.npz,31.3159148917191,31.3159148917191,0,1,binary y vector in NPZ and selected-quads JSONL
+training200,train_0177,data/training200/cases/case_0177.npz,20.8948856671702,21.0678471702551,0.827769559690339,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0178,data/training200/cases/case_0178.npz,31.9832120260745,32.0176206055375,0.107583251597631,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0179,data/training200/cases/case_0179.npz,22.3947382986614,22.4042259662646,0.0423656105141499,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0180,data/training200/cases/case_0180.npz,13.3238981139091,13.3529575935528,0.218100434237013,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0181,data/training200/cases/case_0181.npz,22.2649787955561,22.3492078835895,0.37830302380624,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0182,data/training200/cases/case_0182.npz,29.5029788233035,29.5029788233035,0,1,binary y vector in NPZ and selected-quads JSONL
+training200,train_0183,data/training200/cases/case_0183.npz,16.6309853843572,16.8447745940489,1.28548732832641,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0184,data/training200/cases/case_0184.npz,25.3867554941161,25.4091350024266,0.0881542673525951,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0185,data/training200/cases/case_0185.npz,29.3548572465712,29.4597912217858,0.357467162361506,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0186,data/training200/cases/case_0186.npz,16.8744009244759,16.8804507605329,0.0358521531168132,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0187,data/training200/cases/case_0187.npz,21.0401587417977,21.0898831138899,0.236330783918442,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0188,data/training200/cases/case_0188.npz,32.7927465983883,32.7927465983883,0,1,binary y vector in NPZ and selected-quads JSONL
+training200,train_0189,data/training200/cases/case_0189.npz,16.4239811515388,16.4561822722846,0.196061603144171,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0190,data/training200/cases/case_0190.npz,27.8072110923043,27.8080175752511,0.002900265488926,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0191,data/training200/cases/case_0191.npz,20.6026131100643,20.7423963355605,0.678473282730688,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0192,data/training200/cases/case_0192.npz,33.4114867056939,33.4131604015302,0.00500934259825904,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0193,data/training200/cases/case_0193.npz,15.3054432212498,15.4918281207177,1.2177687164858,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0194,data/training200/cases/case_0194.npz,30.2012076141204,30.214427232503,0.0437718204895719,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0195,data/training200/cases/case_0195.npz,23.3715164963134,23.3996571987294,0.120405975454854,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0196,data/training200/cases/case_0196.npz,33.2415248400336,33.3429114868379,0.304999988093909,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0197,data/training200/cases/case_0197.npz,35.4293272473945,35.4299963349099,0.00188851318212416,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0198,data/training200/cases/case_0198.npz,31.8731130978485,31.873240689663,0.000400311742673504,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0199,data/training200/cases/case_0199.npz,10.9932940186435,11.011932417452,0.169543348670682,0,binary y vector in NPZ and selected-quads JSONL
+training200,train_0200,data/training200/cases/case_0200.npz,36.6524518322375,36.6524518322375,0,1,binary y vector in NPZ and selected-quads JSONL
